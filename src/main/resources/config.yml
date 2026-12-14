@@ -1,0 +1,131 @@
+# MiniProgress: боевой пропуск, ежедневные квесты и кланы.
+# Цвета: &a, &6 и т.д. Команды наград выполняются от имени консоли, %player% = ник игрока.
+
+battlepass:
+  title: "&8Боевой пропуск"
+  # Сколько уровней (не больше 45)
+  max-level: 10
+  # Сколько опыта нужно на каждый уровень
+  xp-per-level: 100
+  # Опыт за время на сервере: сколько опыта и как часто (в минутах). 0 = выключить
+  xp-online: 5
+  xp-online-interval-minutes: 5
+
+# Награды за уровни. free = для всех, premium = для игроков с правом miniprogress.premium
+# *-desc — подпись в меню, список команд выполняется при получении награды.
+levels:
+  1:
+    free-desc: "100 монет"
+    free:
+      - "eco give %player% 100"
+    premium-desc: "500 монет"
+    premium:
+      - "eco give %player% 500"
+  2:
+    free-desc: "5 алмазов"
+    free:
+      - "give %player% diamond 5"
+    premium-desc: "10 алмазов"
+    premium:
+      - "give %player% diamond 10"
+  3:
+    free-desc: "200 монет"
+    free:
+      - "eco give %player% 200"
+    premium-desc: "1000 монет"
+    premium:
+      - "eco give %player% 1000"
+  4:
+    free-desc: "16 золотых слитков"
+    free:
+      - "give %player% gold_ingot 16"
+    premium-desc: "32 золотых слитка"
+    premium:
+      - "give %player% gold_ingot 32"
+  5:
+    free-desc: "300 монет"
+    free:
+      - "eco give %player% 300"
+    premium-desc: "1500 монет"
+    premium:
+      - "eco give %player% 1500"
+  6:
+    free-desc: "8 изумрудов"
+    free:
+      - "give %player% emerald 8"
+    premium-desc: "16 изумрудов"
+    premium:
+      - "give %player% emerald 16"
+  7:
+    free-desc: "400 монет"
+    free:
+      - "eco give %player% 400"
+    premium-desc: "2000 монет"
+    premium:
+      - "eco give %player% 2000"
+  8:
+    free-desc: "золотое яблоко"
+    free:
+      - "give %player% golden_apple 1"
+    premium-desc: "3 золотых яблока"
+    premium:
+      - "give %player% golden_apple 3"
+  9:
+    free-desc: "500 монет"
+    free:
+      - "eco give %player% 500"
+    premium-desc: "2500 монет"
+    premium:
+      - "eco give %player% 2500"
+  10:
+    free-desc: "незеритовый слиток"
+    free:
+      - "give %player% netherite_ingot 1"
+    premium-desc: "3 незеритовых слитка"
+    premium:
+      - "give %player% netherite_ingot 3"
+
+# Ежедневные квесты (сбрасываются каждый день по времени сервера).
+# ID квеста — любое слово из латинских букв и цифр, без точек.
+# type: BREAK_BLOCK (сломать блок) или KILL_MOB (убить моба)
+# target: название блока/моба большими буквами (STONE, ZOMBIE) или ANY — любой
+quests:
+  break_stone:
+    name: "&7Добыть камень"
+    icon: STONE
+    type: BREAK_BLOCK
+    target: STONE
+    amount: 64
+    xp: 50
+    commands:
+      - "eco give %player% 100"
+  kill_zombie:
+    name: "&2Убить зомби"
+    icon: ZOMBIE_HEAD
+    type: KILL_MOB
+    target: ZOMBIE
+    amount: 10
+    xp: 40
+    commands:
+      - "eco give %player% 80"
+  break_any:
+    name: "&eСломать любые блоки"
+    icon: IRON_PICKAXE
+    type: BREAK_BLOCK
+    target: ANY
+    amount: 200
+    xp: 60
+    commands:
+      - "eco give %player% 150"
+  kill_any:
+    name: "&cУбить любых мобов"
+    icon: IRON_SWORD
+    type: KILL_MOB
+    target: ANY
+    amount: 25
+    xp: 50
+    commands:
+      - "eco give %player% 120"
+
+clan:
+  max-members: 10

@@ -1,0 +1,28 @@
+name: MiniProgress
+version: 1.0.0
+main: ru.miniprogress.MiniProgress
+api-version: '1.21'
+softdepend: [PlaceholderAPI]
+commands:
+  bp:
+    description: Battle pass
+    aliases: [battlepass]
+    usage: /bp
+  bpadmin:
+    description: Battle pass admin
+    usage: /bpadmin <addxp|setxp|reset|reload>
+  quests:
+    description: Daily quests
+    aliases: [q, quest]
+    usage: /quests
+  clan:
+    description: Clans
+    aliases: [clans]
+    usage: /clan help
+permissions:
+  miniprogress.premium:
+    description: Premium battle pass track
+    default: false
+  miniprogress.admin:
+    description: Admin commands
+    default: op
